@@ -2,7 +2,8 @@
 {
     margin: 0;
     padding: 0;
-    
+    box-sizing: border-box;
+    font-family: 'Segoe UI Light';
 }
 body
 {
@@ -10,18 +11,40 @@ body
 }
 .container
 {
- background-color: bisque;
+ /*background-color: bisque;*/
+ overflow: hidden;
+}
+.layer
+{
+    width: 100%;
+    height: 100%;
+    padding: 10px 0px;
+    overflow: hidden;
+    position: relative;
+    background-color: rgb(0, 0, 0);
+    border: solid 5px white;
+}
+.img-con
+{
+  border: solid 5px white;
+  overflow: hidden;
+  background-color: black;
+
 }
 .member
 {
-    width: 22%;
-    background-color: black;
-    border: solid 5px white;
-    position: relative;
+    width: 25%;
+    background-color;
+    /*border: solid 5px white;*/
     overflow: hidden;
     float: left;
-    margin-top: 30px;
-    margin-right: 26px;
+    padding: 15px;
+}
+.member-info
+{
+    color: white;
+    padding: 10px;
+
 }
 .member img
 {
@@ -33,9 +56,10 @@ body
     height: 100%;
     width: 100%;
     text-align: center;
+    overflow: hidden;
     position: absolute;
-    top:0;
-    left:0;
+    top:0px;
+    left:0px;
     opacity: 0;
     color: white;
     background-color: rgba(76, 76, 95, 0.7);
@@ -61,24 +85,37 @@ body
     left:120%;
     transition: left 1s 2.5s;
 }
-.member:hover .img-caption
+.layer:hover .img-caption
 {
     opacity: 1;
     transform: rotate(360deg);
 }
-.member:hover img
+.layer:hover img
 {
     transform: scale(1.1);
 }
-.member:hover p
+.layer:hover p
 {
     left: 0;
 }
-.member:hover h1
+.layer:hover h1
 {
   left: 0;
 }
-
+@media(min-width:375px) and (max-width:667px)
+{
+    .member
+    {
+        width: 100%;
+    }
+}
+@media(min-width:668px) and (max-width:1024px)
+{
+    .member
+    {
+        width: 50%;
+    }
+}
 
 
 
